@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_rcs_reg_linear",
+  "source_file": "RCS_Reg v1.50.sas",
+  "source_blob_sha": "d2ee5e99bab00308be226a94b62416dc95ff8837",
+  "source_commit": "c961656953ea42c8b79478e4adf1181c1064f669",
+  "tier": "real_data",
+  "notes": "Caller for the %RCS_Reg macro (Desquilbet & Mariotti 2010). Implements the restricted cubic spline formula directly from RCS_Reg v1.50.sas lines 1261-1264 using 3 explicit knots (AVK_MSV=1 equivalent at ages 28, 50, 75). Mock data of 50 subjects with continuous age exposure and score outcome. Linear regression via PROC GENMOD matches macro TYP_REG=lin behavior. Worked around two Jenner bugs: (1) empty WHERE clause parse error (where=1=1), (2) PROC UNIVARIATE OUTPUT pctlpts only outputs first percentile (bypassed by using explicit knot values)."
+}

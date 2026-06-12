@@ -1,0 +1,55 @@
+                                 RCS spline components: age with 3 knots at 28, 50, 75
+
+                                                  The MEANS Procedure
+
+ Variable           N              Mean           Std Dev        Minimum           Maximum
+ -----------------------------------------------------------------------------------------
+ age               50        53.5400000        17.9058878     22.0000000        83.0000000
+ age_RCS_lin       50        53.5400000        17.9058878     22.0000000        83.0000000
+ age_RCS_S1        50     30183.8112000     32923.6888554      0.0000000     99264.0000000
+ -----------------------------------------------------------------------------------------
+
+                                 RCS spline components: age with 3 knots at 28, 50, 75
+
+      The GENMOD Procedure
+       Model Information
+
+Item                       Value
+----------------------  --------
+Response Variable          SCORE
+Distribution              normal
+Link Function           identity
+Number of Observations        50
+
+   Analysis of Maximum Likelihood Parameter Estimates
+
+Parameter    Estimate  Std Error  Chi-Square  Pr > ChiSq
+-----------  --------  ---------  ----------  ----------
+(Intercept)   12.0405     2.0647     34.0081      <.0001
+AGE_RCS_LIN    1.3244     0.0514    663.2761      <.0001
+AGE_RCS_S1    -0.0006     0.0000    489.1462      <.0001
+SEX            0.6914     0.6261      1.2194      0.2695
+
+Criteria for Assessing Goodness of Fit
+
+Criterion           Value
+--------------  ---------
+Deviance         221.1953
+Log Likelihood  -108.1225
+AIC              226.2450
+BIC              235.8051
+                                         Observations with RCS spline variables
+
+  Obs  AGE  AGE_RCS_LIN  AGE_RCS_S1  SCORE
+    1   22           22           0     45
+    2   25           25           0     48
+    3   27           27           0     51
+    4   30           30           8     53
+    5   32           32          64     55
+    6   35           35         343     58
+    7   37           37         729     60
+    8   39           39        1331     62
+    9   41           41        2197     64
+   10   43           43        3375     65
+
+... 40 more observations (showing 10 of 50)

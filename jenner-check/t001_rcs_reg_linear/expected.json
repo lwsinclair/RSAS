@@ -1,0 +1,21 @@
+{
+  "_captured_at": "2026-06-12T17:30:00Z",
+  "_captured_run_id": "r_019ebce2a8167e2397d605070d83c027",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: DATA study_RCS",
+    "NOTE: Wrote study_RCS (50 rows, 5 columns).",
+    "NOTE: PROC MEANS statement used.",
+    "NOTE: PROC GENMOD data=study_RCS",
+    "NOTE: PROC PRINT completed: 10 observations printed, 4 variables"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
